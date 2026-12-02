@@ -1,0 +1,534 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>João Vinicius Lago dos Santos — Suporte de TI N1</title>
+  <meta name="description" content="Portfólio de João Vinicius Lago dos Santos: estagiário de TI em suporte N1 (helpdesk) e estudante de Ciência da Computação na ATITUS Educação, em Passo Fundo (RS).">
+  <meta name="theme-color" content="#0a0c0f">
+  <meta name="color-scheme" content="dark light">
+
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:title" content="João Vinicius Lago dos Santos — Suporte de TI N1">
+  <meta property="og:description" content="Estagiário de TI (suporte N1) e estudante de Ciência da Computação. Abra um chamado e vamos conversar.">
+
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans+Condensed:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+
+  <script>
+    /* Aplica o tema antes da primeira pintura, evitando flash. */
+    (function () {
+      try {
+        var saved = localStorage.getItem('theme');
+        var theme = saved || (matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
+        document.documentElement.dataset.theme = theme;
+      } catch (e) { /* armazenamento indisponível: mantém o padrão */ }
+      document.documentElement.classList.add('js');
+    })();
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "João Vinicius Lago dos Santos",
+    "jobTitle": "Estagiário de TI — Suporte N1",
+    "email": "mailto:vinicilago515@gmail.com",
+    "alumniOf": { "@type": "CollegeOrUniversity", "name": "ATITUS Educação" },
+    "address": { "@type": "PostalAddress", "addressLocality": "Passo Fundo", "addressRegion": "RS", "addressCountry": "BR" },
+    "knowsLanguage": ["pt-BR", "en"]
+  }
+  </script>
+</head>
+
+<body>
+  <a class="skip-link" href="#conteudo">Ir para o conteúdo</a>
+
+  <!-- ░░ CABEÇALHO ░░ -->
+  <header class="site-header" data-header>
+    <div class="container site-header__inner">
+      <a class="brand" href="#inicio" aria-label="João Vinicius — início">
+        <span class="brand__mark" aria-hidden="true">JV</span>
+        <span class="brand__text">
+          <span class="brand__name">João Vinicius</span>
+          <span class="brand__sub">status<span aria-hidden="true">/</span>perfil</span>
+        </span>
+      </a>
+
+      <nav class="nav" id="menu" aria-label="Principal" data-nav>
+        <ul class="nav__list">
+          <li><a href="#sobre">Sobre</a></li>
+          <li><a href="#habilidades">Habilidades</a></li>
+          <li><a href="#sistemas">Sistemas</a></li>
+          <li><a href="#experiencia">Experiência</a></li>
+          <li><a href="#formacao">Formação</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+      </nav>
+
+      <div class="site-header__actions">
+        <button class="icon-btn" type="button" data-theme-toggle aria-pressed="false" aria-label="Alternar tema claro/escuro">
+          <svg class="icon icon--moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5Z"/></svg>
+          <svg class="icon icon--sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+        </button>
+        <button class="icon-btn nav-toggle" type="button" aria-expanded="false" aria-controls="menu" data-nav-toggle aria-label="Abrir menu">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="conteudo">
+
+    <!-- ░░ INÍCIO ░░ -->
+    <section class="hero" id="inicio" aria-labelledby="hero-title">
+      <div class="container hero__grid">
+        <div class="hero__copy">
+          <p class="eyebrow">
+            <span class="dot dot--ok dot--pulse" aria-hidden="true"></span>
+            Status atual: disponível para oportunidades
+          </p>
+
+          <h1 class="hero__name" id="hero-title">
+            João Vinicius
+            <span class="hero__surname">Lago dos Santos</span>
+          </h1>
+
+          <p class="hero__role">Suporte de TI N1 <span aria-hidden="true">·</span> Ciência da Computação</p>
+
+          <p class="hero__lead">
+            Do chamado à solução, com registro preciso, comunicação clara e foco na satisfação de quem está do outro lado da tela.
+          </p>
+
+          <div class="hero__cta">
+            <a class="btn btn--primary" href="#contato">Abrir chamado</a>
+            <a class="btn btn--ghost" href="#experiencia">Ver experiência</a>
+          </div>
+
+          <dl class="facts">
+            <div class="facts__item">
+              <dt>Função atual</dt>
+              <dd>Estagiário de TI · Clínica Kozma</dd>
+            </div>
+            <div class="facts__item">
+              <dt>Formação</dt>
+              <dd>Ciência da Computação · 7º semestre</dd>
+            </div>
+            <div class="facts__item">
+              <dt>Idioma</dt>
+              <dd>Inglês intermediário</dd>
+            </div>
+            <div class="facts__item">
+              <dt>Local</dt>
+              <dd>Passo Fundo, RS · <time data-clock datetime="">--:--</time></dd>
+            </div>
+          </dl>
+        </div>
+
+        <figure class="badge" data-tilt>
+          <div class="badge__lanyard" aria-hidden="true"></div>
+          <div class="badge__card">
+            <div class="badge__head">
+              <span class="badge__tag">Perfil profissional</span>
+              <span class="badge__led" aria-hidden="true"></span>
+            </div>
+            <picture>
+              <source srcset="assets/joao.webp" type="image/webp">
+              <img class="badge__photo" src="assets/joao.jpg" width="436" height="556" alt="Retrato de João Vinicius Lago dos Santos, de terno escuro e camisa branca" fetchpriority="high">
+            </picture>
+            <figcaption class="badge__body">
+              <strong class="badge__name">João Vinicius L. dos Santos</strong>
+              <span class="badge__role">Estagiário de TI · Suporte N1</span>
+              <span class="badge__meta">ATITUS Educação · Passo Fundo, RS</span>
+              <span class="badge__barcode" aria-hidden="true"></span>
+            </figcaption>
+          </div>
+        </figure>
+      </div>
+
+      <div class="container">
+        <div class="status-banner" role="status">
+          <span class="dot dot--ok" aria-hidden="true"></span>
+          <p><strong>Disponível.</strong> Em busca de oportunidades nas áreas de TI, suporte e atendimento ao cliente.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ░░ SOBRE ░░ -->
+    <section class="section" id="sobre" aria-labelledby="sobre-title">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="section__index">01 / Sobre</p>
+          <h2 class="section__title" id="sobre-title">Como eu trabalho um chamado</h2>
+        </header>
+
+        <div class="about">
+          <div class="about__text reveal">
+            <p>
+              Sou estudante de Ciência da Computação e estagiário de TI na Clínica Kozma, onde atuo no suporte de primeiro nível (N1) com GLPI, Tasy, TeamViewer e Zimbra.
+            </p>
+            <p>
+              Antes da TI, trabalhei dois anos com atendimento ativo e receptivo em telemarketing. Foi lá que aprendi a negociar, adaptar a abordagem a cada perfil de cliente e registrar informações com rapidez e precisão, habilidades que levo para o suporte.
+            </p>
+            <p>
+              Meu objetivo é crescer na área de TI, unindo a base técnica da graduação à experiência real com usuários.
+            </p>
+          </div>
+
+          <div class="lifecycle reveal" data-lifecycle>
+            <div class="lifecycle__bar">
+              <span class="lifecycle__label">Ciclo do chamado</span>
+              <span class="lifecycle__hint" id="lifecycle-hint">Selecione uma etapa</span>
+            </div>
+
+            <div class="lifecycle__tabs" role="tablist" aria-label="Etapas do ciclo do chamado" aria-describedby="lifecycle-hint">
+              <button class="lifecycle__tab" role="tab" id="tab-1" aria-controls="panel-1" aria-selected="true" tabindex="0"><span class="lifecycle__num">01</span><span class="lifecycle__name">Abertura</span></button>
+              <button class="lifecycle__tab" role="tab" id="tab-2" aria-controls="panel-2" aria-selected="false" tabindex="-1"><span class="lifecycle__num">02</span><span class="lifecycle__name">Classificação</span></button>
+              <button class="lifecycle__tab" role="tab" id="tab-3" aria-controls="panel-3" aria-selected="false" tabindex="-1"><span class="lifecycle__num">03</span><span class="lifecycle__name">Diagnóstico</span></button>
+              <button class="lifecycle__tab" role="tab" id="tab-4" aria-controls="panel-4" aria-selected="false" tabindex="-1"><span class="lifecycle__num">04</span><span class="lifecycle__name">Resolução</span></button>
+              <button class="lifecycle__tab" role="tab" id="tab-5" aria-controls="panel-5" aria-selected="false" tabindex="-1"><span class="lifecycle__num">05</span><span class="lifecycle__name">Escalona&shy;mento</span></button>
+            </div>
+
+            <div class="lifecycle__panels">
+              <div class="lifecycle__panel" role="tabpanel" id="panel-1" aria-labelledby="tab-1">
+                <h3>Abertura</h3>
+                <p>Atendo o usuário e registro o chamado de forma rápida e precisa, com as informações necessárias para que ninguém precise perguntar duas vezes.</p>
+                <span class="chip">GLPI</span>
+              </div>
+              <div class="lifecycle__panel" role="tabpanel" id="panel-2" aria-labelledby="tab-2" hidden>
+                <h3>Classificação</h3>
+                <p>Classifico o incidente e acompanho o andamento, mantendo o histórico organizado e o usuário informado.</p>
+                <span class="chip">GLPI</span>
+              </div>
+              <div class="lifecycle__panel" role="tabpanel" id="panel-3" aria-labelledby="tab-3" hidden>
+                <h3>Diagnóstico</h3>
+                <p>Identifico o problema de software, seja uma dificuldade de uso ou um erro no sistema, e, quando necessário, acesso a máquina remotamente.</p>
+                <span class="chip">TeamViewer</span><span class="chip">Tasy</span>
+              </div>
+              <div class="lifecycle__panel" role="tabpanel" id="panel-4" aria-labelledby="tab-4" hidden>
+                <h3>Resolução</h3>
+                <p>Instalo e configuro programas, oriento o usuário e confirmo que o problema foi de fato resolvido.</p>
+                <span class="chip">TeamViewer</span><span class="chip">Zimbra</span>
+              </div>
+              <div class="lifecycle__panel" role="tabpanel" id="panel-5" aria-labelledby="tab-5" hidden>
+                <h3>Escalonamento</h3>
+                <p>Quando o problema é complexo, encaminho às equipes responsáveis (N2 / Infraestrutura) com o contexto já documentado.</p>
+                <span class="chip">N2</span><span class="chip">Infraestrutura</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ░░ HABILIDADES ░░ -->
+    <section class="section section--alt" id="habilidades" aria-labelledby="hab-title">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="section__index">02 / Habilidades</p>
+          <h2 class="section__title" id="hab-title">Componentes do serviço</h2>
+          <p class="section__lead">Cada competência abaixo é usada no dia a dia do suporte e do atendimento.</p>
+        </header>
+
+        <div class="components reveal">
+          <article class="component-group">
+            <h3 class="component-group__title">Suporte técnico</h3>
+            <ul class="component-list">
+              <li><span class="dot dot--ok" aria-hidden="true"></span>Suporte N1 e helpdesk</li>
+              <li><span class="dot dot--ok" aria-hidden="true"></span>Identificação e resolução de problemas de software</li>
+              <li><span class="dot dot--ok" aria-hidden="true"></span>Instalação e configuração de programas</li>
+              <li><span class="dot dot--ok" aria-hidden="true"></span>Acesso remoto para manutenção</li>
+            </ul>
+          </article>
+
+          <article class="component-group">
+            <h3 class="component-group__title">Atendimento e comunicação</h3>
+            <ul class="component-list">
+              <li><span class="dot dot--ok" aria-hidden="true"></span>Comunicação e atendimento ao público</li>
+              <li><span class="dot dot--ok" aria-hidden="true"></span>Atendimento ativo e receptivo, com empatia</li>
+              <li><span class="dot dot--ok" aria-hidden="true"></span>Negociação e resolução de problemas</li>
+              <li><span class="dot dot--ok" aria-hidden="true"></span>Escuta ativa</li>
+            </ul>
+          </article>
+
+          <article class="component-group">
+            <h3 class="component-group__title">Produtividade</h3>
+            <ul class="component-list">
+              <li><span class="dot dot--ok" aria-hidden="true"></span>Digitação rápida e precisa</li>
+              <li><span class="dot dot--ok" aria-hidden="true"></span>Excel aplicado à organização de dados</li>
+              <li><span class="dot dot--ok" aria-hidden="true"></span>Pacote Office</li>
+            </ul>
+          </article>
+
+          <article class="component-group">
+            <h3 class="component-group__title">Perfil</h3>
+            <ul class="component-list">
+              <li><span class="dot dot--ok" aria-hidden="true"></span>Proativo</li>
+              <li><span class="dot dot--ok" aria-hidden="true"></span>Trabalho em equipe</li>
+              <li><span class="dot dot--ok" aria-hidden="true"></span>Desempenho sob pressão</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ░░ SISTEMAS ░░ -->
+    <section class="section" id="sistemas" aria-labelledby="sis-title">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="section__index">03 / Sistemas</p>
+          <h2 class="section__title" id="sis-title">Sistemas que eu opero</h2>
+          <p class="section__lead">As ferramentas do meu dia a dia no suporte, e o que eu faço em cada uma.</p>
+        </header>
+
+        <div class="systems">
+          <article class="system reveal">
+            <header class="system__head"><span class="system__kind">Gestão de chamados</span><span class="status"><span class="dot dot--ok" aria-hidden="true"></span>Em uso</span></header>
+            <h3 class="system__name">GLPI</h3>
+            <p>Abertura, classificação e acompanhamento de chamados e incidentes.</p>
+          </article>
+
+          <article class="system reveal">
+            <header class="system__head"><span class="system__kind">Sistema hospitalar</span><span class="status"><span class="dot dot--ok" aria-hidden="true"></span>Em uso</span></header>
+            <h3 class="system__name">Tasy</h3>
+            <p>Suporte aos usuários, identificando erros e dificuldades de uso.</p>
+          </article>
+
+          <article class="system reveal">
+            <header class="system__head"><span class="system__kind">Acesso remoto</span><span class="status"><span class="dot dot--ok" aria-hidden="true"></span>Em uso</span></header>
+            <h3 class="system__name">TeamViewer</h3>
+            <p>Manutenção, configuração e suporte a distância.</p>
+          </article>
+
+          <article class="system reveal">
+            <header class="system__head"><span class="system__kind">E-mail corporativo</span><span class="status"><span class="dot dot--ok" aria-hidden="true"></span>Em uso</span></header>
+            <h3 class="system__name">Zimbra</h3>
+            <p>Gerenciamento do e-mail corporativo.</p>
+          </article>
+
+          <article class="system reveal">
+            <header class="system__head"><span class="system__kind">Processos de TI</span><span class="status"><span class="dot dot--ok" aria-hidden="true"></span>Em uso</span></header>
+            <h3 class="system__name">Animatti</h3>
+            <p>Apoio aos processos de TI no dia a dia da equipe.</p>
+          </article>
+
+          <article class="system reveal">
+            <header class="system__head"><span class="system__kind">Dados e rotina</span><span class="status"><span class="dot dot--ok" aria-hidden="true"></span>Em uso</span></header>
+            <h3 class="system__name">Excel e Office</h3>
+            <p>Organização de dados e rotinas administrativas.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ░░ EXPERIÊNCIA ░░ -->
+    <section class="section section--alt" id="experiencia" aria-labelledby="exp-title">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="section__index">04 / Experiência</p>
+          <h2 class="section__title" id="exp-title">Histórico de atuação</h2>
+        </header>
+
+        <ol class="log">
+          <li class="log__entry reveal">
+            <details open>
+              <summary class="log__summary">
+                <span class="log__marker log__marker--live" aria-hidden="true"></span>
+                <span class="log__main">
+                  <span class="log__role">Estagiário de TI — Suporte N1 / Helpdesk</span>
+                  <span class="log__org">Clínica Kozma</span>
+                </span>
+                <span class="log__side">
+                  <span class="badge-status badge-status--live">Em andamento</span>
+                  <span class="log__time">Atual</span>
+                </span>
+              </summary>
+              <ul class="log__list">
+                <li>Atendimento aos usuários e suporte técnico de primeiro nível (N1).</li>
+                <li>Abertura, classificação e acompanhamento de chamados e incidentes no GLPI.</li>
+                <li>Identificação e resolução de problemas de software.</li>
+                <li>Acesso remoto via TeamViewer para manutenção, configuração e suporte.</li>
+                <li>Instalação e configuração de programas.</li>
+                <li>Suporte aos usuários do Tasy (sistema hospitalar), identificando erros e dificuldades de uso.</li>
+                <li>Gerenciamento do e-mail corporativo (Zimbra) e uso do Animatti como apoio aos processos de TI.</li>
+                <li>Encaminhamento de problemas complexos às equipes responsáveis (N2 / Infraestrutura).</li>
+              </ul>
+            </details>
+          </li>
+
+          <li class="log__entry reveal">
+            <details>
+              <summary class="log__summary">
+                <span class="log__marker" aria-hidden="true"></span>
+                <span class="log__main">
+                  <span class="log__role">Atendente de Telemarketing</span>
+                  <span class="log__org">Empresa São João · Setor de Marketing</span>
+                </span>
+                <span class="log__side">
+                  <span class="badge-status">Concluído</span>
+                  <span class="log__time">2 anos de experiência</span>
+                </span>
+              </summary>
+              <ul class="log__list">
+                <li>Atendimento ativo e receptivo a clientes, com foco em satisfação e cumprimento de metas.</li>
+                <li>Negociação e resolução de problemas, adaptando a abordagem a diferentes perfis de clientes.</li>
+                <li>Registro rápido e preciso de informações durante o atendimento, garantindo agilidade no suporte.</li>
+                <li>Uso de Excel e ferramentas de informática para organização de dados e rotinas administrativas.</li>
+              </ul>
+            </details>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ░░ FORMAÇÃO ░░ -->
+    <section class="section" id="formacao" aria-labelledby="for-title">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="section__index">05 / Formação</p>
+          <h2 class="section__title" id="for-title">Base acadêmica e idiomas</h2>
+        </header>
+
+        <div class="education">
+          <article class="card reveal">
+            <p class="card__kicker">Graduação · em andamento</p>
+            <h3 class="card__title">Ciência da Computação</h3>
+            <p class="card__sub">ATITUS Educação · 7º semestre</p>
+
+            <div class="span" data-span data-start="2023-01-01" data-end="2027-12-31">
+              <div class="span__track" role="img" aria-label="Linha do tempo da graduação: início em janeiro de 2023, previsão de término em dezembro de 2027.">
+                <div class="span__fill" data-span-fill></div>
+                <div class="span__now" data-span-now><span>hoje</span></div>
+              </div>
+              <div class="span__legend">
+                <span>01/2023</span>
+                <span>12/2027</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="card reveal">
+            <p class="card__kicker">Idioma</p>
+            <h3 class="card__title">Inglês</h3>
+            <p class="card__sub">Nível intermediário</p>
+            <p class="card__text">Três anos de escola de idiomas (Upon).</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ░░ CONTATO ░░ -->
+    <section class="section section--alt" id="contato" aria-labelledby="con-title">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="section__index">06 / Contato</p>
+          <h2 class="section__title" id="con-title">Abrir chamado</h2>
+          <p class="section__lead">Tem uma vaga, um projeto ou só quer conversar? Registre abaixo e eu respondo.</p>
+        </header>
+
+        <div class="contact">
+          <aside class="channels reveal" aria-label="Canais diretos">
+            <h3 class="channels__title">Canais diretos</h3>
+            <ul class="channels__list">
+              <li>
+                <a class="channel" href="mailto:vinicilago515@gmail.com">
+                  <span class="channel__label">E-mail</span>
+                  <span class="channel__value">vinicilago515@gmail.com</span>
+                </a>
+              </li>
+              <li>
+                <a class="channel" href="https://wa.me/5554991182206" target="_blank" rel="noopener noreferrer">
+                  <span class="channel__label">WhatsApp</span>
+                  <span class="channel__value">(54) 99118-2206</span>
+                </a>
+              </li>
+              <li>
+                <div class="channel channel--static">
+                  <span class="channel__label">Localização</span>
+                  <span class="channel__value">Passo Fundo, RS</span>
+                </div>
+              </li>
+            </ul>
+          </aside>
+
+          <div class="ticket reveal">
+            <form class="ticket__form" data-ticket-form novalidate>
+              <div class="ticket__bar">
+                <span class="ticket__id" data-ticket-id>Novo chamado</span>
+                <span class="status"><span class="dot dot--info" aria-hidden="true"></span>Rascunho</span>
+              </div>
+
+              <div class="field">
+                <label for="t-name">Nome</label>
+                <input id="t-name" name="name" type="text" autocomplete="name" required minlength="2" placeholder="Como posso te chamar?">
+                <p class="field__error" data-error-for="t-name" hidden></p>
+              </div>
+
+              <div class="field">
+                <label for="t-email">E-mail</label>
+                <input id="t-email" name="email" type="email" autocomplete="email" required placeholder="voce@empresa.com">
+                <p class="field__error" data-error-for="t-email" hidden></p>
+              </div>
+
+              <div class="field-row">
+                <div class="field">
+                  <label for="t-category">Categoria</label>
+                  <select id="t-category" name="category">
+                    <option>Oportunidade de vaga</option>
+                    <option>Projeto ou parceria</option>
+                    <option>Conversa / networking</option>
+                    <option>Outro assunto</option>
+                  </select>
+                </div>
+                <div class="field">
+                  <label for="t-priority">Prioridade</label>
+                  <select id="t-priority" name="priority">
+                    <option>Normal</option>
+                    <option>Alta</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="field">
+                <label for="t-message">Descrição</label>
+                <textarea id="t-message" name="message" rows="5" required minlength="10" placeholder="Conte um pouco sobre o contexto..."></textarea>
+                <p class="field__error" data-error-for="t-message" hidden></p>
+              </div>
+
+              <button class="btn btn--primary btn--block" type="submit">Registrar chamado</button>
+              <p class="ticket__note">Ao registrar, seu aplicativo de e-mail abre com a mensagem pronta para envio.</p>
+            </form>
+
+            <div class="ticket__receipt" data-ticket-receipt hidden tabindex="-1">
+              <p class="ticket__receipt-kicker"><span class="dot dot--ok" aria-hidden="true"></span>Chamado registrado</p>
+              <p class="ticket__receipt-id" data-receipt-id>—</p>
+              <p class="ticket__receipt-text">Abri seu app de e-mail com tudo preenchido. Falta só enviar. Se preferir, use uma das opções abaixo.</p>
+              <div class="ticket__receipt-actions">
+                <a class="btn btn--primary" data-receipt-mail href="#">Abrir e-mail novamente</a>
+                <a class="btn btn--ghost" data-receipt-wa href="#" target="_blank" rel="noopener noreferrer">Enviar pelo WhatsApp</a>
+                <button class="btn btn--ghost" type="button" data-receipt-copy>Copiar texto</button>
+                <button class="btn btn--text" type="button" data-receipt-new>Novo chamado</button>
+              </div>
+              <p class="sr-only" role="status" aria-live="polite" data-receipt-live></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <p>© <span data-year>2026</span> João Vinicius Lago dos Santos</p>
+      <p class="site-footer__meta">Passo Fundo, RS</p>
+      <a class="site-footer__top" href="#inicio">Voltar ao topo <span aria-hidden="true">↑</span></a>
+    </div>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>
